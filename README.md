@@ -83,7 +83,7 @@ After running the script:
 
 Note: These events use `external_customer_id` and may not be tied to fully configured customers in the sandbox.
 
-[Screenshot]
+<img width="1273" height="587" alt="Screen Shot 2026-03-19 at 10 30 46 PM" src="https://github.com/user-attachments/assets/c0ba2d1c-9fe5-4db2-8d46-a4674a3df9d8" />
 
 ## Future Improvements
 
